@@ -9,8 +9,8 @@
 //   up, and a 70 bp winner pays for several small losers.
 //
 //   FILLER (dip scalp, $100): when flat and the core is quiet, buy a dip of
-//   12 bps below the 5-bar EMA — small mean-reversion ticks that recur all
-//   day — and flip it fast: take profit at +20 bps, stop at -15 bps, or out
+//   10 bps below the 5-bar EMA — small mean-reversion ticks that recur all
+//   day — and flip it fast: take profit at +20 bps, stop at -12 bps, or out
 //   after 10 bars. The filler is not there to make money; it keeps the bot
 //   trading near one round trip per 12 bars so the race's 20-trade bar is
 //   reachable in a normal 4-hour block, at a small cost the core funds.
@@ -42,10 +42,10 @@ const CORE_MAX_HOLD = 90;
 
 // Filler leg.
 const FILL_EMA_BARS = 5;
-const FILL_DIP_BPS = 12; // close 12 bps below the 5-bar EMA
+const FILL_DIP_BPS = 10; // close 10 bps below the 5-bar EMA
 const FILL_SIZE = 100_000_000n; // $100
 const FILL_TP_BPS = 20;
-const FILL_SL_BPS = 15;
+const FILL_SL_BPS = 12;
 const FILL_MAX_HOLD = 10;
 
 const closes: number[] = [];
